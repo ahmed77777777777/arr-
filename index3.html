@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+let grades = [85, 42, 90, 67, 30, 78, 55];
+
+function gradesReport(arr) {
+    let sum = 0;
+    let average = 0;
+    let max = arr[0];
+    let min = arr[0];
+    let passed = 0;
+    let failed = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        
+        sum += arr[i];
+
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+        
+        if (arr[i] < min) {
+            min = arr[i];
+        }
+
+        if (arr[i] >= 50) {
+            passed++;
+        } else {
+            failed++;
+        }
+    }
+    average = sum / arr.length;
+    console.log("Total Grades: " + sum);
+    console.log("Average: " + average.toFixed(2));
+    console.log("Highest Grade: " + max);
+    console.log("Lowest Grade: " + min);
+    console.log("Passed Students: " + passed);
+    console.log("Failed Students: " + failed);
+}
+
+gradesReport(grades);
+
+    </script>
+</body>
+</html>

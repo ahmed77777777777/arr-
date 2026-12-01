@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+let students = ["Omar", "Ahmed", "Sara", "Mona", "Karim"];
+
+let sortedStudents = students.slice();
+sortedStudents.sort();
+console.log("A to Z: " + sortedStudents);
+
+sortedStudents.reverse();
+console.log("Z to A: " + sortedStudents);
+console.log("Original: " + students);
+let alphabetical = students.slice().sort();
+
+console.log("First Name: " + alphabetical[0]);
+console.log("Last Name: " + alphabetical[alphabetical.length - 1]);
+let count = 0;
+
+for (let i = 0; i < students.length; i++) {
+    if (students[i].length > 4) {
+        count++;
+    }
+}
+console.log("Names longer than 4: " + count);
+
+    </script>
+</body>
+</html>

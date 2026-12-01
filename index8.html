@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+function sentenceInfo(sentence) {
+    let words = sentence.split(" ");
+    console.log("Words Count: " + words.length);
+    console.log("First Word: " + words[0]);
+    console.log("Last Word: " + words[words.length - 1]);
+    let longest = words[0];
+
+    for (let i = 0; i < words.length; i++) {
+        if (words[i].length > longest.length) {
+            longest = words[i];
+        }
+    }
+
+    console.log("Longest Word: " + longest);
+
+    words.reverse();
+    console.log("Reversed: " + words.join(" "));
+}
+sentenceInfo("I love learning JavaScript");
+
+    </script>
+</body>
+</html>

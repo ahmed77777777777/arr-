@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let numbers = [1, 2, 2, 3, 4, 4, 4, 5, 1];
+function removeDuplicates(arr) {
+    let unique = [];
+    for (let i = 0; i < arr.length; i++) {
+        if (!unique.includes(arr[i])) {
+            unique.push(arr[i]);
+        }
+    }
+    return unique;
+}
+let result = removeDuplicates(numbers);
+console.log("Unique: " + result);
+let removed = numbers.length - result.length;
+console.log("Removed: " + removed + " items");
+ 
+    </script>
+</body>
+</html>

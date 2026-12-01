@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+let classA = ["Ali", "Mona", "Omar", "Sara"];
+let classB = ["Sara", "Hassan", "Ali", "Nour"];
+
+function commonStudents(a, b) {
+    let common = [];
+
+    for (let i = 0; i < a.length; i++) {
+        if (b.includes(a[i])) {
+            common.push(a[i]);
+        }
+    }
+
+    return common;
+}
+
+function onlyIn(a, b) {
+    let only = [];
+    for (let i = 0; i < a.length; i++) {
+        if (!b.includes(a[i])) {
+            only.push(a[i]);
+        }
+    }
+
+    return only;
+}
+
+function allStudents(a, b) {
+    let all = a.concat(b);
+    let unique = [];
+    for (let i = 0; i < all.length; i++) {
+        if (!unique.includes(all[i])) {
+            unique.push(all[i]);
+        }
+    }
+    return unique;
+}
+
+let common = commonStudents(classA, classB);
+let onlyA = onlyIn(classA, classB);
+let all = allStudents(classA, classB);
+console.log("Common Students: " + common);
+console.log("Count: " + common.length);
+console.log("Only In A: " + onlyA);
+console.log("Count: " + onlyA.length);
+console.log("All Students: " + all);
+console.log("Count: " + all.length);
+    </script>
+</body>
+</html>

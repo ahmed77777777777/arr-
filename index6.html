@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+let playlist = ["Song A", "Song B", "Song C", "Song D", "Song E"];
+let newSongs = ["Song Y", "Song Z"];
+let topThree = playlist.slice(0, 3);
+
+console.log("Top Three: " + topThree);
+console.log("Original Playlist: " + playlist);
+let index = playlist.indexOf("Song C");
+if (index !== -1) {
+    playlist.splice(index, 1);
+}
+playlist.splice(1, 0, "Song X");
+let finalPlaylist = playlist.concat(newSongs);
+console.log("Final Playlist: " + finalPlaylist.join(" | "));
+console.log("Songs Count: " + finalPlaylist.length);
+
+    </script>
+</body>
+</html>
